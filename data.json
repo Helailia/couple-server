@@ -1,0 +1,190 @@
+{
+  "calendar": [
+    {
+      "id": "cal_1787162616826_n98qh",
+      "title": "[Любовь] Я тебя люблю!",
+      "date": "2026-08-19",
+      "time": "23:03",
+      "description": "Вова признался(ась) в любви: «Я тебя люблю!»",
+      "target": "ALL",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T18:03:36.826Z"
+    },
+    {
+      "id": "cal_1787158742670_a73c4",
+      "title": "зпшка",
+      "date": "2026-08-25",
+      "time": "",
+      "description": "зпшка",
+      "target": "ALL",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:59:02.670Z"
+    },
+    {
+      "id": "cal_1787158720406_5tycn",
+      "title": "[График] Выходной",
+      "date": "2026-08-31",
+      "time": "",
+      "description": "SHIFT_OFF",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:40.406Z"
+    },
+    {
+      "id": "cal_1787158718790_scwkn",
+      "title": "[График] Выходной",
+      "date": "2026-08-30",
+      "time": "",
+      "description": "SHIFT_OFF",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:38.790Z"
+    },
+    {
+      "id": "cal_1787158715817_7ws1y",
+      "title": "[График] День",
+      "date": "2026-08-29",
+      "time": "",
+      "description": "SHIFT_DAY",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:35.817Z"
+    },
+    {
+      "id": "cal_1787158714201_6aryi",
+      "title": "[График] День",
+      "date": "2026-08-28",
+      "time": "",
+      "description": "SHIFT_DAY",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:34.201Z"
+    },
+    {
+      "id": "cal_1787158712179_hy2gf",
+      "title": "[График] Выходной",
+      "date": "2026-08-27",
+      "time": "",
+      "description": "SHIFT_OFF",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:32.179Z"
+    },
+    {
+      "id": "cal_1787158710685_gkl9r",
+      "title": "[График] Выходной",
+      "date": "2026-08-26",
+      "time": "",
+      "description": "SHIFT_OFF",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:30.685Z"
+    },
+    {
+      "id": "cal_1787158705752_plr7l",
+      "title": "[График] День",
+      "date": "2026-08-25",
+      "time": "",
+      "description": "SHIFT_DAY",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:25.752Z"
+    },
+    {
+      "id": "cal_1787158704422_roz7o",
+      "title": "[График] День",
+      "date": "2026-08-24",
+      "time": "",
+      "description": "SHIFT_DAY",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:24.422Z"
+    },
+    {
+      "id": "cal_1787158702383_xe3to",
+      "title": "[График] Выходной",
+      "date": "2026-08-23",
+      "time": "",
+      "description": "SHIFT_OFF",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:22.383Z"
+    },
+    {
+      "id": "cal_1787158701150_w9ie7",
+      "title": "[График] Выходной",
+      "date": "2026-08-22",
+      "time": "",
+      "description": "SHIFT_OFF",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:21.150Z"
+    },
+    {
+      "id": "cal_1787158698897_l69p9",
+      "title": "[График] День",
+      "date": "2026-08-21",
+      "time": "",
+      "description": "SHIFT_DAY",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:18.897Z"
+    },
+    {
+      "id": "cal_1787158691471_j5umm",
+      "title": "[График] День",
+      "date": "2026-08-20",
+      "time": "",
+      "description": "SHIFT_DAY",
+      "target": "VOVA",
+      "createdBy": "Вова",
+      "createdAt": "2026-08-19T16:58:11.471Z"
+    }
+  ],
+  "passwords": [
+    {
+      "id": "pwd_1787159675910_boobt",
+      "service": "y",
+      "login": "t",
+      "password": "h",
+      "category": "Дом & Wi-Fi",
+      "notes": "H",
+      "updatedBy": "Таня",
+      "updatedAt": "2026-08-19T17:14:35.910Z"
+    }
+  ],
+  "images": [
+    {
+      "id": "img_1787156470305_nd17f",
+      "filename": "image-1787156469388-285595423.jpg",
+      "url": "/uploads/image-1787156469388-285595423.jpg",
+      "caption": "Вова",
+      "sender": "Любимый человек",
+      "createdAt": "2026-08-19T16:21:10.305Z"
+    }
+  ],
+  "latestDrawing": {
+    "id": "draw_1787163635266",
+    "filename": "drawing-1787163635265-706430551.png",
+    "url": "/uploads/drawing-1787163635265-706430551.png",
+    "sender": "Вова",
+    "note": "",
+    "updatedAt": "2026-08-19T18:20:35.266Z"
+  },
+  "latestLove": {
+    "id": "love_1787168067574",
+    "sender": "Таня",
+    "message": "Таня признался(ась) в любви: «Я тебя люблю!»",
+    "timestamp": "2026-08-19T19:34:27.574Z"
+  },
+  "moods": {
+    "Вова": {
+      "mood": "love",
+      "updatedAt": "2026-08-19T18:05:03.245Z"
+    },
+    "Таня": {
+      "mood": "love",
+      "updatedAt": "2026-08-19T19:35:53.595Z"
+    }
+  }
+}
